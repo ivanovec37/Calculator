@@ -1,4 +1,4 @@
-package main
+package main // Первый небольшой проект на языке Go
 
 import (
 	"fmt"
