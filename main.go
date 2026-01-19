@@ -3,19 +3,19 @@ package main // Первый небольшой проект на языке Go
 import (
 	"fmt"
 )
-
+// Функция сложения
 func add(a, b float64) float64 {
 	return a + b
 }
-
+//Функция вычитания
 func subtract(a, b float64) float64 {
 	return a - b
 }
-
+// фенкция умножения
 func multiply(a, b float64) float64 {
 	return a * b
 }
-
+//Проверка деления на 0
 func divide(a, b float64) float64 {
 	if b == 0 {
 		fmt.Println("Ошибка: деление на ноль!")
@@ -23,7 +23,7 @@ func divide(a, b float64) float64 {
 	}
 	return a / b
 }
-
+//Функция для работы с пользователем
 func getInput() (float64, float64, string) {
 	var a, b float64
 	var operator string
